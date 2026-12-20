@@ -1,0 +1,2 @@
+# Retrieval Evaluation Metrics
+Hit-rate at k measures the proportion of test queries for which at least one relevant document appears in the top k retrieved results. For each query, the evaluator compares retrieved document identifiers with a set of gold relevant identifiers. Recall at k measures the fraction of all relevant documents retrieved. Mean reciprocal rank rewards placing the first relevant result near the top. Evaluation sets should contain realistic questions and manually checked relevance labels.

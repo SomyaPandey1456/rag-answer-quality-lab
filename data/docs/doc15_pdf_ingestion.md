@@ -1,0 +1,2 @@
+# PDF Ingestion
+PDF ingestion extracts text from portable document files before chunking and indexing. Text-based PDFs can often be parsed directly, while scanned PDFs require optical character recognition. Extraction quality should be sampled manually because columns, tables, headers, and footnotes may be read in the wrong order. If a document is mostly images, OCR is required before text retrieval can work.

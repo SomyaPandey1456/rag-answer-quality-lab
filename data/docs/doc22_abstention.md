@@ -1,0 +1,2 @@
+# Abstention and Fallback Rules
+A RAG assistant should abstain when retrieved evidence does not support a reliable answer. A fallback can say that the available documents do not contain enough information and suggest what information is missing. The retrieval score threshold should be calibrated on validation data because similarity scores are not probabilities. Abstention reduces unsupported answers but can also reject answerable questions if the threshold is too strict.

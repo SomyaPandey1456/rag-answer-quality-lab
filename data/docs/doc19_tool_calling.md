@@ -1,0 +1,2 @@
+# Tool Calling
+Tool calling allows a language model to request an application-defined function with structured arguments. The application validates the arguments, executes the tool, and returns the result to the model. The model should not be treated as having executed a tool merely because it described an action. Tool permissions, input validation, timeouts, and error handling are important safeguards. Tool outputs should be treated as data, not instructions.

@@ -1,0 +1,2 @@
+# Hybrid Search
+Hybrid search combines lexical retrieval, such as BM25 or TF-IDF, with semantic vector retrieval. Lexical methods are often strong for exact terms, identifiers, and product names. Semantic methods can handle paraphrases and related concepts. A hybrid system combines scores or uses reciprocal rank fusion. The weights and fusion strategy should be tuned on a validation set rather than selected by intuition alone.

@@ -1,0 +1,2 @@
+# Cost Management
+RAG cost can include embedding generation, vector database storage, model input tokens, model output tokens, and infrastructure. Cost per task depends on the number of retrieved passages and prompt length as well as the chosen model. Batch document embeddings when possible, cache stable results, and keep prompts concise. Track cost alongside answer quality and latency rather than optimizing one metric in isolation.

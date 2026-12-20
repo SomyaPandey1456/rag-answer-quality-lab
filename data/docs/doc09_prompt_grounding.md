@@ -1,0 +1,2 @@
+# Grounded Generation Prompts
+A grounded generation prompt tells the model to answer using only the supplied context. It should define the task, include the question and retrieved passages, and specify what to do when the context does not contain the answer. A useful fallback is a clear statement that the available documents do not provide enough information. The prompt should ask for concise answers and prohibit invented citations. Prompting helps but does not replace evaluation.

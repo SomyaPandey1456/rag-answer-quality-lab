@@ -1,0 +1,2 @@
+# Chunk Metadata
+Each chunk should retain metadata such as document identifier, filename, heading, page number, and chunk index. Metadata makes it possible to show citations, filter retrieval by source, and debug poor results. Do not discard source identifiers during preprocessing. If the same text appears in multiple documents, metadata helps distinguish the original sources.

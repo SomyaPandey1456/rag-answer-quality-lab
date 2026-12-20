@@ -1,0 +1,2 @@
+# Building an Evaluation Dataset
+A useful RAG evaluation dataset contains realistic user questions, expected relevant source documents, and ideally reference answers or key facts. Include easy, difficult, ambiguous, and unanswerable questions. Relevance labels should be reviewed by a human. Keep the test set separate from prompt tuning where possible. Record dataset versions so changes in metrics can be interpreted over time.

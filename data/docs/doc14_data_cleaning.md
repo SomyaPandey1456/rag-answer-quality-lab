@@ -1,0 +1,2 @@
+# Document Cleaning
+Before indexing, documents should be checked for empty pages, repeated headers, broken characters, navigation text, and duplicated content. Poor extraction can create noisy chunks and reduce retrieval quality. Cleaning should preserve meaningful headings, tables, units, and relationships. Keep a record of source filenames and document identifiers so retrieved evidence can be traced back to its origin.

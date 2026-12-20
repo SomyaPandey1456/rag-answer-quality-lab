@@ -1,0 +1,2 @@
+# Monitoring RAG Quality
+After deployment, monitor retrieval failures, user feedback, latency, error rates, and changes in document content. Save a small sample of questions and retrieved sources for periodic review while respecting privacy requirements. Re-run a fixed evaluation set after changing the retriever, prompt, model, or corpus. A quality dashboard should show trends rather than a single score.

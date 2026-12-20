@@ -1,0 +1,2 @@
+# Text Embeddings
+A text embedding is a numerical vector representing the meaning or features of a piece of text. Similar texts are expected to have vectors that are close under a similarity measure such as cosine similarity. Embeddings are commonly used for semantic retrieval because a query can match a passage even when the wording differs. Embedding quality depends on the model, language, domain, and text length. Embeddings are not facts or answers; they are representations used to compare text.

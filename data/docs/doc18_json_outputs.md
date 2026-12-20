@@ -1,0 +1,2 @@
+# Structured Outputs
+Structured outputs constrain a model response to a defined format, often JSON matching a schema. A schema can specify required fields, types, enumerations, and nested objects. Validation catches malformed responses before downstream code uses them. A robust application should handle validation failures with a retry or safe fallback. Valid JSON is not automatically factually correct, so content still needs evaluation.

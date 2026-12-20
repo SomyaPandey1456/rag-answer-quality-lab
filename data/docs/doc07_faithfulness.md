@@ -1,0 +1,2 @@
+# Answer Faithfulness
+Faithfulness describes whether an answer is supported by the evidence supplied to the generation system. A faithful answer should not introduce unsupported facts, invented numbers, or claims that contradict the retrieved passages. Faithfulness is different from answer relevance: an answer can address the question but still contain unsupported details. Human review is important for high-impact applications. Automated lexical-overlap checks can be used as a rough diagnostic, but they do not reliably understand paraphrases or entailment.

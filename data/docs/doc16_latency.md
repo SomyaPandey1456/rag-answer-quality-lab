@@ -1,0 +1,2 @@
+# Latency in RAG Systems
+End-to-end RAG latency includes query embedding or vectorization, retrieval, optional reranking, prompt construction, model generation, and network overhead. Measure each stage separately when possible. Caching repeated queries, reducing unnecessary context, selecting a faster model, and avoiding excessive reranking can reduce latency. Report average and percentile latency over multiple runs because a single measurement is not representative.

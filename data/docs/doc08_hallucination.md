@@ -1,0 +1,2 @@
+# Hallucinations in Language Models
+A hallucination is generated content that is false, unsupported, or presented with more certainty than the evidence allows. Hallucinations can occur when context is missing, ambiguous, outdated, or ignored by the model. Common mitigations include retrieving better evidence, instructing the model to abstain when evidence is insufficient, limiting answer scope, citing source passages, and evaluating outputs. No prompt or retrieval system eliminates hallucinations completely.

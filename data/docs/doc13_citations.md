@@ -1,0 +1,2 @@
+# Source Citations
+Citations connect generated claims to the source passages used to support them. A simple RAG system can attach a document identifier and chunk identifier to every retrieved passage. The answer can then show which sources were used. Citation presence alone does not prove that a claim is supported; citation correctness should be checked by verifying that the cited passage entails the claim.

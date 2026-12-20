@@ -1,0 +1,100 @@
+[
+  {
+    "id": "q01",
+    "question": "What are the main stages in a RAG pipeline?",
+    "gold_docs": [
+      "doc01_rag_overview.md"
+    ],
+    "reference": "A RAG pipeline includes ingestion, chunking, indexing, retrieval, context assembly, generation, and evaluation."
+  },
+  {
+    "id": "q02",
+    "question": "Why is overlap used when splitting documents into chunks?",
+    "gold_docs": [
+      "doc02_chunking.md"
+    ],
+    "reference": "Overlap preserves context around chunk boundaries so facts and explanations are less likely to be separated."
+  },
+  {
+    "id": "q03",
+    "question": "What does cosine similarity do in text retrieval?",
+    "gold_docs": [
+      "doc03_embeddings.md",
+      "doc04_vector_search.md"
+    ],
+    "reference": "Cosine similarity compares the direction of vectors to estimate how similar their represented text is."
+  },
+  {
+    "id": "q04",
+    "question": "What is one weakness of TF-IDF retrieval?",
+    "gold_docs": [
+      "doc05_tfidf.md"
+    ],
+    "reference": "TF-IDF may miss semantic matches when the query uses synonyms or different wording."
+  },
+  {
+    "id": "q05",
+    "question": "How is retrieval hit-rate at k calculated?",
+    "gold_docs": [
+      "doc06_retrieval_metrics.md"
+    ],
+    "reference": "It is the proportion of test queries with at least one relevant document among the top k results."
+  },
+  {
+    "id": "q06",
+    "question": "How is faithfulness different from relevance?",
+    "gold_docs": [
+      "doc07_faithfulness.md"
+    ],
+    "reference": "Relevance means the answer addresses the question; faithfulness means its claims are supported by the supplied evidence."
+  },
+  {
+    "id": "q07",
+    "question": "Give two ways to reduce hallucinations in a RAG assistant.",
+    "gold_docs": [
+      "doc08_hallucination.md",
+      "doc09_prompt_grounding.md"
+    ],
+    "reference": "Retrieve better evidence, require grounded answers, abstain when evidence is insufficient, and cite sources."
+  },
+  {
+    "id": "q08",
+    "question": "What is the trade-off introduced by reranking?",
+    "gold_docs": [
+      "doc10_reranking.md"
+    ],
+    "reference": "Reranking can improve relevance ordering but adds latency and computational cost."
+  },
+  {
+    "id": "q09",
+    "question": "Why combine lexical and semantic retrieval?",
+    "gold_docs": [
+      "doc11_hybrid_search.md"
+    ],
+    "reference": "Lexical retrieval helps exact terms while semantic retrieval helps paraphrases and related concepts."
+  },
+  {
+    "id": "q10",
+    "question": "Why should retrieved context not be too large?",
+    "gold_docs": [
+      "doc12_context_window.md"
+    ],
+    "reference": "Excess context increases cost and latency and can distract the model with irrelevant passages."
+  },
+  {
+    "id": "q11",
+    "question": "Does adding a citation guarantee that an answer is supported?",
+    "gold_docs": [
+      "doc13_citations.md"
+    ],
+    "reference": "No. The cited passage must actually support or entail the claim."
+  },
+  {
+    "id": "q12",
+    "question": "What should be done when a PDF is scanned rather than text-based?",
+    "gold_docs": [
+      "doc15_pdf_ingestion.md"
+    ],
+    "reference": "Use optical character recognition to extract text from scanned PDF pages."
+  }
+]

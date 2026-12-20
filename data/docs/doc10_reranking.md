@@ -1,0 +1,2 @@
+# Retrieval Reranking
+Reranking is a second-stage process that reorders an initial set of retrieved passages using a more detailed relevance model. A common design retrieves a larger candidate set with a fast method and reranks those candidates with a cross-encoder. Reranking can improve the position of relevant evidence but adds latency and computational cost. It should be compared with the original retriever using the same evaluation questions and metrics.

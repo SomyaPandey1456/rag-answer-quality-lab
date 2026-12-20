@@ -1,0 +1,2 @@
+# Vector Search
+Vector search retrieves items by comparing a query vector with stored document vectors. A vector index can use exact nearest-neighbour search or approximate nearest-neighbour methods for larger collections. Cosine similarity is a common measure when vector direction matters more than magnitude. Vector search can improve semantic matching, but it does not guarantee that retrieved passages are correct or sufficient. Retrieval should be evaluated with representative questions and known relevant documents.

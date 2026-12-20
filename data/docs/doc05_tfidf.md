@@ -1,0 +1,2 @@
+# TF-IDF Retrieval
+Term frequency-inverse document frequency (TF-IDF) represents text using weighted word counts. A term receives more weight when it appears frequently in a document but is less common across the collection. TF-IDF with cosine similarity is a lightweight lexical retrieval baseline. It is fast, explainable, and easy to run locally. However, it may miss semantic matches when a query uses synonyms or different wording from the document. Stemming, stop-word removal, and n-gram features can affect results.

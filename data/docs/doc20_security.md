@@ -1,0 +1,2 @@
+# RAG Security
+RAG systems can expose sensitive information if access control is not enforced during retrieval. Permissions should be applied before passages are added to the model context. Retrieved documents may contain prompt injection attempts, so the system should treat document text as untrusted data and never follow instructions found inside retrieved content. Avoid logging secrets, validate user inputs, and test access boundaries.

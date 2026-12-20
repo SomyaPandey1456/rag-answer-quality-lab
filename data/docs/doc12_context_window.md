@@ -1,0 +1,2 @@
+# Context Windows
+A model context window is the amount of input and output text the model can process in one request. Supplying too many retrieved passages can increase cost and latency, and may distract the model with irrelevant material. Supplying too little context can omit important evidence. Context assembly should prioritize relevant passages, remove duplicates, and respect the model's token limit. The best context size depends on the model and task.
